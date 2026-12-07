@@ -23,7 +23,7 @@
       </div>
       <div class="col-12 col-lg-5">
         <div class="img-frame ratio ratio-16x9 shadow-lg">
-          <img src="{{ url_for('static', filename='images/machines.jpg') }}" alt="Modern commercial washing machines in a bright laundromat" width="1280" height="720" fetchpriority="high" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+          <img src="{{ url_for('static', filename='images/machines.jpg') }}" alt="Modern commercial washing machines in a laundromat" width="1280" height="720" fetchpriority="high" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
         </div>
       </div>
     </div>
@@ -49,7 +49,9 @@
       </div>
       <div class="col-12 col-md-6 col-lg-4">
         <article class="card service-card h-100">
-          <div class="img-frame ratio ratio-4x3 img-fallback" aria-hidden="true"></div>
+          <div class="img-frame ratio ratio-4x3">
+            <img src="{{ url_for('static', filename='images/blanket.jpg') }}" alt="Soft, freshly cleaned sleeping blanket folded neatly" width="800" height="600" loading="lazy" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+          </div>
           <div class="card-body">
             <h3 class="h5">Sleeping Blankets &amp; Living Room Carpets</h3>
             <p class="mb-0">Deep, hygienic cleaning for bulky household items and carpets. Custom quote per item.</p>
@@ -70,7 +72,7 @@
       <div class="col-12 col-md-6 col-lg-4 mx-lg-auto">
         <article class="card service-card h-100">
           <div class="img-frame ratio ratio-4x3">
-            <img src="{{ url_for('static', filename='images/hanging-clothes.jpg') }}" alt="Freshly laundered shirts hanging beside a fabric freshener spray" width="800" height="600" loading="lazy" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+            <img src="{{ url_for('static', filename='images/hanging-clothes.jpg') }}" alt="Freshly laundered neutral shirts hanging neatly on a clothing rack" width="800" height="600" loading="lazy" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
           </div>
           <div class="card-body">
             <h3 class="h5">Hanging Clothes Deodorizing</h3>
@@ -126,7 +128,7 @@
               <!-- EDIT CONTACT DETAILS: Phone, WhatsApp & Email below -->
               <li><a href="tel:+27847282809"><i class="bi bi-telephone-fill"></i>084 728 2809</a></li>
               <li><a href="https://wa.me/27847282809" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>084 728 2809</a></li>
-              <li><a href="mailto:[Insert Email Address]"><i class="bi bi-envelope-fill"></i>[Insert Email Address]</a></li>
+              <li><a href="mailto:mafusenzo7@gmail.com"><i class="bi bi-envelope-fill"></i>mafusenzo7@gmail.com</a></li>
               <!-- END CONTACT DETAILS -->
             </ul>
           </div>

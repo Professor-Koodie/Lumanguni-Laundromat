@@ -17,7 +17,7 @@ templates/
   policy.html           Policy accordion
 static/
   css/styles.css        All custom styling
-  images/               Put the 4 AI images here (see below)
+  images/               Stock photography used across the site (see CREDITS.md)
 ```
 
 ## Run locally
@@ -31,17 +31,12 @@ python app.py
 
 Open http://localhost:5000
 
-## Add the images
+## Image assets
 
-Generate the 4 images with the prompts in `static/images/PROMPTS.md` and save them as:
-
-- `static/images/machines.jpg` (16:9)
-- `static/images/folded-clothes.jpg` (4:3)
-- `static/images/washed-shoes.jpg` (4:3)
-- `static/images/hanging-clothes.jpg` (4:3)
-
-Until they exist, a blue placeholder tile is shown, so the layout never breaks.
-Tip: export them at about 1600px wide and compress them (e.g. squoosh.app) so pages load fast on mobile data.
+The site includes locally stored Pexels photos for the laundromat, blankets,
+folded clothes, shoes and hanging clothes. The photos are free to use under the
+[Pexels License](https://www.pexels.com/license/); photographer credits and
+source links are listed in `static/images/CREDITS.md`.
 
 ## Edit business details
 
