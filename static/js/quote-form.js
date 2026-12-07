@@ -51,9 +51,11 @@
           : "Please enter an estimated weight (kg) or item quantity.",
       pickup_time: !pickupTime
         ? "Please choose a drop-off/pickup time."
-        : pickupTime < "08:30" || pickupTime > "18:00"
-          ? "Please choose a time between 08:30 AM and 18:00 PM."
-          : "",
+        : !/^([01]\d|2[0-3]):[0-5]\d$/.test(pickupTime)
+          ? "Please enter the time as HH:MM (e.g. 09:30)."
+          : pickupTime < "08:30" || pickupTime > "18:00"
+            ? "Please choose a time between 08:30 AM and 18:00 PM."
+            : "",
       notes:
         notes.length <= 800 ? "" : "Notes must be under 800 characters.",
     };
