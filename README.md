@@ -18,7 +18,7 @@ In the repository settings, open **Pages**, choose **Deploy from a branch**, sel
 
 ## Quote form
 
-The form validates fields in the browser and shows a confirmation. It does not send or store submissions; receiving requests requires a form service or backend.
+The form validates fields in the browser and opens a prefilled email to `mafusenzo7@gmail.com`. Review the draft and press Send in your email app; the static site cannot send email automatically.
 
 ## Images
 

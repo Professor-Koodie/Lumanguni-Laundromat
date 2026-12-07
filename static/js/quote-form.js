@@ -71,10 +71,21 @@
       return;
     }
 
+    const emailBody = [
+      `Name: ${name}`,
+      `Phone / WhatsApp: ${phone}`,
+      `Email: ${email}`,
+      `Services: ${selectedServices.map((service) => service.value).join(", ")}`,
+      `Quantity: ${quantity}`,
+      `Preferred drop-off/pickup time: ${pickupTime}`,
+      `Notes: ${notes || "None"}`,
+    ].join("\r\n");
+    const emailLink =
+      `mailto:mafusenzo7@gmail.com?subject=${encodeURIComponent(`Laundry quotation request from ${name}`)}` +
+      `&body=${encodeURIComponent(emailBody)}`;
+
     alert.classList.add("d-none");
     document.getElementById("confirmation-name").textContent = name;
-    document.getElementById("confirmation-phone").textContent = phone;
-    document.getElementById("confirmation-email").textContent = email;
     document.getElementById("confirmation-services").textContent =
       selectedServices.map((service) => service.value).join(", ");
     document.getElementById("confirmation-quantity").textContent = quantity;
@@ -83,5 +94,6 @@
     formCard.classList.add("d-none");
     confirmation.classList.remove("d-none");
     confirmation.scrollIntoView({ behavior: "smooth", block: "start" });
+    window.location.href = emailLink;
   });
 })();
