@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-12 col-lg-7">
+        <span class="badge badge-soft mb-3">Imbali &bull; Pietermaritzburg</span>
+        <h1 class="display-5 fw-bold">Fast, reliable laundry care in Imbali, Pietermaritzburg</h1>
+        <p class="lead">Wash, dry, fold &amp; Staysoft for just <strong>R26/kg</strong>, ready in <strong>4 to 12 hours</strong>.</p>
+        <ul class="list-inline hero-facts">
+          <li class="list-inline-item"><i class="bi bi-tag-fill"></i> R26/kg</li>
+          <li class="list-inline-item"><i class="bi bi-stopwatch-fill"></i> 4&ndash;12 hr turnaround</li>
+          <li class="list-inline-item"><i class="bi bi-clock-fill"></i> 08:30 AM &ndash; 18:00 PM</li>
+        </ul>
+        <div class="d-grid d-sm-flex gap-2 mt-4">
+          <a href="{{ url_for('quote') }}" class="btn btn-light btn-lg"><i class="bi bi-receipt me-2"></i>Request a Quotation</a>
+          <a href="https://wa.me/27847282809" target="_blank" rel="noopener" class="btn btn-outline-light btn-lg"><i class="bi bi-whatsapp me-2"></i>WhatsApp Us</a>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <div class="img-frame ratio ratio-16x9 shadow-lg">
+          <img src="{{ url_for('static', filename='images/machines.jpg') }}" alt="Modern commercial washing machines in a bright laundromat" width="1280" height="720" fetchpriority="high" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORE SERVICES -->
+<section class="section section-tint">
+  <div class="container">
+    <h2 class="section-title text-center">Our Core Services</h2>
+    <p class="text-center text-muted mb-5">Everything your household laundry needs, under one roof.</p>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card service-card h-100">
+          <div class="img-frame ratio ratio-4x3">
+            <img src="{{ url_for('static', filename='images/folded-clothes.jpg') }}" alt="Neatly folded fresh clothes and towels" width="800" height="600" loading="lazy" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+          </div>
+          <div class="card-body">
+            <h3 class="h5">Wash, Dry, Fold &amp; Staysoft</h3>
+            <p class="mb-0">Full everyday clothing laundry care with fresh Staysoft fabric softener at <strong>R26/kg</strong>.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card service-card h-100">
+          <div class="img-frame ratio ratio-4x3 img-fallback" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3 class="h5">Sleeping Blankets &amp; Living Room Carpets</h3>
+            <p class="mb-0">Deep, hygienic cleaning for bulky household items and carpets. Custom quote per item.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card service-card h-100">
+          <div class="img-frame ratio ratio-4x3">
+            <img src="{{ url_for('static', filename='images/washed-shoes.jpg') }}" alt="Freshly cleaned spotless sneakers" width="800" height="600" loading="lazy" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+          </div>
+          <div class="card-body">
+            <h3 class="h5">Washed Shoes</h3>
+            <p class="mb-0">Dedicated footwear cleaning for a fresh, hygienic finish. Custom quote per pair.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 mx-lg-auto">
+        <article class="card service-card h-100">
+          <div class="img-frame ratio ratio-4x3">
+            <img src="{{ url_for('static', filename='images/hanging-clothes.jpg') }}" alt="Freshly laundered shirts hanging beside a fabric freshener spray" width="800" height="600" loading="lazy" onerror="this.onerror=null;this.parentElement.classList.add('img-fallback');this.remove();">
+          </div>
+          <div class="card-body">
+            <h3 class="h5">Hanging Clothes Deodorizing</h3>
+            <p class="mb-0">A fresh deodorizing treatment for hanging garments, no full wash needed.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING & TURNAROUND BANNER -->
+<section class="banner">
+  <div class="container">
+    <div class="row g-4 text-center align-items-center">
+      <div class="col-12 col-md-4">
+        <div class="banner-big">R26<small>/kg</small></div>
+        <div>Standard wash, dry, fold &amp; Staysoft</div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="banner-big">4&ndash;12<small> hrs</small></div>
+        <div>Turnaround time</div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="banner-big"><i class="bi bi-chat-quote-fill"></i></div>
+        <div>Custom quotes for blankets, carpets &amp; shoes</div>
+        <a href="{{ url_for('quote') }}" class="btn btn-light mt-2">Get a quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION & HOURS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Find Us</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6">
+        <div class="card info-card h-100">
+          <div class="card-body">
+            <h3 class="h5"><i class="bi bi-geo-alt-fill me-2"></i>Location</h3>
+            <p>Unit 3, 1654 Thwala Rd,<br>Imbali, Pietermaritzburg, 3201</p>
+            <h3 class="h5 mt-4"><i class="bi bi-clock-fill me-2"></i>Operating Hours</h3>
+            <p class="mb-0">08:30 AM &ndash; 18:00 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card info-card h-100">
+          <div class="card-body">
+            <h3 class="h5"><i class="bi bi-headset me-2"></i>Contact Us</h3>
+            <ul class="list-unstyled contact-list mb-0">
+              <!-- EDIT CONTACT DETAILS: Phone, WhatsApp & Email below -->
+              <li><a href="tel:+27847282809"><i class="bi bi-telephone-fill"></i>084 728 2809</a></li>
+              <li><a href="https://wa.me/27847282809" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>084 728 2809</a></li>
+              <li><a href="mailto:[Insert Email Address]"><i class="bi bi-envelope-fill"></i>[Insert Email Address]</a></li>
+              <!-- END CONTACT DETAILS -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

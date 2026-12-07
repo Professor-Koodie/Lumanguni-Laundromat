@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}Policy{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+  <div class="container">
+    <h1 class="fw-bold">Our Policy</h1>
+    <p class="mb-0">Clear terms so you always know what to expect.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-9">
+        <div class="accordion policy-accordion" id="policyAccordion">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#p1" aria-expanded="true" aria-controls="p1">
+                <i class="bi bi-stopwatch-fill me-2"></i> Turnaround &amp; Hours Policy
+              </button>
+            </h2>
+            <div id="p1" class="accordion-collapse collapse show" data-bs-parent="#policyAccordion">
+              <div class="accordion-body">
+                <ul class="mb-0">
+                  <li>Standard orders are completed within a <strong>4 to 12-hour</strong> window.</li>
+                  <li>Drop-offs and collections are during operating hours: <strong>08:30 AM &ndash; 18:00 PM</strong>.</li>
+                  <li>Bulky items such as blankets and carpets may take longer. We will confirm the time when quoting.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p2" aria-expanded="false" aria-controls="p2">
+                <i class="bi bi-cash-coin me-2"></i> Pricing &amp; Weighing Policy
+              </button>
+            </h2>
+            <div id="p2" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+              <div class="accordion-body">
+                <ul class="mb-0">
+                  <li>Standard clothing is charged at <strong>R26/kg</strong> (wash, dry, fold &amp; Staysoft) and is weighed before washing.</li>
+                  <li>Sleeping blankets, living room carpets and shoes are quoted separately, per item.</li>
+                  <li>You will be told the weight and price before work begins.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p3" aria-expanded="false" aria-controls="p3">
+                <i class="bi bi-shield-check me-2"></i> Garment, Carpet &amp; Shoe Care Policy
+              </button>
+            </h2>
+            <div id="p3" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+              <div class="accordion-body">
+                <ul class="mb-0">
+                  <li><strong>Pocket checks:</strong> please empty pockets before drop-off. We check pockets, but are not responsible for items left inside.</li>
+                  <li><strong>Fabric labels:</strong> we follow care-label guidelines. Please tell us about delicate or special-care items.</li>
+                  <li><strong>Colour separation:</strong> whites, darks and colours are separated to prevent colour transfer.</li>
+                  <li><strong>Stain care:</strong> we treat stains with care, but some old or set-in stains may not fully lift.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p4" aria-expanded="false" aria-controls="p4">
+                <i class="bi bi-lock-fill me-2"></i> Unclaimed Items &amp; Privacy Policy
+              </button>
+            </h2>
+            <div id="p4" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+              <div class="accordion-body">
+                <ul class="mb-0">
+                  <li><strong>Unclaimed items:</strong> items not collected within <strong>30 days</strong> may be donated or disposed of. Contact us if you need more time. <!-- EDIT: storage timeframe (30 days) can be changed here --></li>
+                  <li><strong>Privacy:</strong> details you submit on the quotation form (name, phone, email and notes) are used only to respond to your request and are not shared with third parties.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="{{ url_for('quote') }}" class="btn btn-sky btn-lg">Request a Quotation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
